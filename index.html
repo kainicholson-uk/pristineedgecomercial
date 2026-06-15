@@ -1,0 +1,1902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PristineEdge Commercial | Commercial Cleaning North East England</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0F1F3D;
+      --navy-mid: #1B2F5E;
+      --steel: #3B5280;
+      --accent: #C8A84B;
+      --white: #FFFFFF;
+      --off-white: #F5F6F8;
+      --gray: #6B7280;
+      --light-gray: #E5E7EB;
+      --text: #1A1A2E;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(15, 31, 61, 0.97);
+      backdrop-filter: blur(8px);
+      padding: 0 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px;
+      border-bottom: 1px solid rgba(200,168,75,0.2);
+    }
+
+    .nav-logo {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.2rem;
+      color: var(--white);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-logo span { color: var(--accent); }
+
+    .nav-links {
+      display: flex; gap: 2rem; list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.75);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .nav-cta {
+      background: var(--accent);
+      color: var(--navy) !important;
+      padding: 0.5rem 1.2rem;
+      border-radius: 3px;
+      font-weight: 600 !important;
+      color: var(--navy);
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      background: var(--navy);
+      display: flex; align-items: center;
+      padding: 100px 5% 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(200,168,75,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+      align-items: center;
+      max-width: 860px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      display: flex; align-items: center; gap: 0.75rem;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      width: 32px; height: 1px;
+      background: var(--accent);
+    }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.05;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+      max-width: 480px;
+    }
+
+    .hero-actions {
+      display: flex; gap: 1rem; flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--navy);
+      padding: 0.9rem 2rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border: none; border-radius: 3px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(200,168,75,0.3);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      padding: 0.9rem 2rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 3px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* TRUST BAR */
+    .trust-bar {
+      background: var(--off-white);
+      padding: 1.5rem 5%;
+      border-bottom: 1px solid var(--light-gray);
+    }
+
+    .trust-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex; align-items: center; gap: 0.6rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--navy-mid);
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .trust-icon {
+      width: 18px; height: 18px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px;
+      color: var(--navy);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* SERVICES */
+    .section {
+      padding: 100px 5%;
+    }
+
+    .section-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 4rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      font-size: 1rem;
+      color: var(--gray);
+      line-height: 1.7;
+      margin-top: 1rem;
+      max-width: 560px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--light-gray);
+      border-top: 3px solid var(--navy-mid);
+      padding: 2rem;
+      border-radius: 4px;
+      transition: border-top-color 0.25s, transform 0.25s, box-shadow 0.25s;
+    }
+
+    .service-card:hover {
+      border-top-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+    }
+
+    .service-icon {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .service-card h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.75rem;
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--gray);
+      line-height: 1.65;
+    }
+
+    /* HERO STATS HORIZONTAL */
+    .hero-stats-row {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 6px;
+      overflow: hidden;
+      margin-top: 2.5rem;
+    }
+
+    .stat-card-h {
+      flex: 1;
+      padding: 1.5rem 1.75rem;
+      text-align: center;
+    }
+
+    .stat-number-h {
+      font-family: 'Syne', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .stat-label-h {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.45);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-top: 0.4rem;
+      line-height: 1.4;
+    }
+
+    .stat-divider {
+      width: 1px;
+      height: 48px;
+      background: rgba(255,255,255,0.1);
+      flex-shrink: 0;
+    }
+    .service-detail {
+      padding: 80px 5%;
+      border-bottom: 1px solid var(--light-gray);
+    }
+
+    .service-detail:nth-child(even) {
+      background: var(--off-white);
+    }
+
+    .service-detail-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .service-detail-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-detail-icon {
+      font-size: 2.5rem;
+      width: 64px; height: 64px;
+      background: var(--navy);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .service-detail h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .service-detail-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    .service-detail-intro {
+      font-size: 1rem;
+      color: var(--gray);
+      line-height: 1.75;
+      margin-bottom: 2rem;
+      max-width: 800px;
+    }
+
+    .service-detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 900px) {
+      .service-detail-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .service-detail-grid { grid-template-columns: 1fr; }
+    }
+
+    .detail-box {
+      background: var(--white);
+      border: 1px solid var(--light-gray);
+      border-top: 3px solid var(--navy-mid);
+      padding: 1.5rem;
+      border-radius: 4px;
+    }
+
+    .service-detail:nth-child(even) .detail-box {
+      background: var(--white);
+    }
+
+    .detail-box.hazard { border-top-color: #DC2626; }
+    .detail-box.process { border-top-color: var(--accent); }
+    .detail-box.included { border-top-color: #059669; }
+
+    .detail-box-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+      display: flex; align-items: center; gap: 0.5rem;
+    }
+
+    .detail-box.hazard .detail-box-label { color: #DC2626; }
+    .detail-box.process .detail-box-label { color: #92710A; }
+    .detail-box.included .detail-box-label { color: #059669; }
+
+    .detail-box h4 {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.75rem;
+    }
+
+    .detail-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .detail-list li {
+      font-size: 0.85rem;
+      color: var(--gray);
+      line-height: 1.5;
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .detail-list li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--light-gray);
+      font-size: 0.8rem;
+    }
+
+    /* STAFF / TRAINING SECTION */
+    .training-section {
+      background: var(--navy);
+      padding: 100px 5%;
+    }
+
+    .training-intro {
+      max-width: 1200px;
+      margin: 0 auto 4rem;
+    }
+
+    .training-intro h2 { color: var(--white); }
+    .training-intro .section-sub { color: rgba(255,255,255,0.55); }
+
+    .training-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .training-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 6px;
+      padding: 2rem;
+    }
+
+    .training-card-icon {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .training-card h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .training-card p {
+      font-size: 0.87rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.65;
+      margin-bottom: 1rem;
+    }
+
+    .training-tags {
+      display: flex; flex-wrap: wrap; gap: 0.4rem;
+    }
+
+    .training-tag {
+      background: rgba(200,168,75,0.12);
+      border: 1px solid rgba(200,168,75,0.25);
+      color: var(--accent);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.6rem;
+      border-radius: 3px;
+    }
+
+    .coshh-banner {
+      max-width: 1200px;
+      margin: 3rem auto 0;
+      background: rgba(200,168,75,0.08);
+      border: 1px solid rgba(200,168,75,0.3);
+      border-radius: 6px;
+      padding: 2rem 2.5rem;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .coshh-icon {
+      font-size: 3rem;
+    }
+
+    .coshh-banner h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .coshh-banner p {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.7;
+    }
+
+    @media (max-width: 600px) {
+      .coshh-banner { grid-template-columns: 1fr; gap: 1rem; }
+    }
+
+    /* WHY US */
+    .why-section {
+      background: var(--navy);
+      padding: 100px 5%;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .why-left h2 { color: var(--white); }
+    .why-left .section-sub { color: rgba(255,255,255,0.55); }
+
+    .why-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-top: 2.5rem;
+    }
+
+    .why-list li {
+      display: flex; align-items: flex-start; gap: 1rem;
+      color: rgba(255,255,255,0.8);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .why-check {
+      width: 22px; height: 22px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px;
+      color: var(--navy);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .why-right {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .highlight-box {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(200,168,75,0.2);
+      padding: 1.75rem;
+      border-radius: 4px;
+    }
+
+    .highlight-box h4 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .highlight-box p {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.6;
+    }
+
+    /* AREAS */
+    .areas-section {
+      background: var(--off-white);
+      padding: 80px 5%;
+    }
+
+    .areas-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .areas-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 2.5rem;
+    }
+
+    .area-tag {
+      background: var(--white);
+      border: 1px solid var(--light-gray);
+      padding: 0.6rem 1.25rem;
+      border-radius: 100px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--navy-mid);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .area-tag:hover {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    /* TESTIMONIALS */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .testimonial-card {
+      background: var(--off-white);
+      border: 1px solid var(--light-gray);
+      padding: 2rem;
+      border-radius: 4px;
+    }
+
+    .stars {
+      color: var(--accent);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .testimonial-card blockquote {
+      font-size: 0.92rem;
+      color: var(--text);
+      line-height: 1.7;
+      font-style: italic;
+      margin-bottom: 1.25rem;
+    }
+
+    .testimonial-author {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .testimonial-co {
+      font-size: 0.78rem;
+      color: var(--gray);
+      margin-top: 0.2rem;
+    }
+
+    /* PRICING */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .price-card {
+      background: var(--white);
+      border: 1px solid var(--light-gray);
+      padding: 2rem;
+      border-radius: 4px;
+      position: relative;
+    }
+
+    .price-card.featured {
+      background: var(--navy);
+      border-color: var(--navy);
+    }
+
+    .price-badge {
+      position: absolute;
+      top: -12px; left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
+      color: var(--navy);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.9rem;
+      border-radius: 100px;
+    }
+
+    .price-card h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .price-card.featured h3 { color: var(--white); }
+
+    .price-amount {
+      font-family: 'Syne', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1;
+      margin: 1rem 0 0.25rem;
+    }
+
+    .price-card.featured .price-amount { color: var(--accent); }
+
+    .price-period {
+      font-size: 0.8rem;
+      color: var(--gray);
+      margin-bottom: 1.5rem;
+    }
+
+    .price-card.featured .price-period { color: rgba(255,255,255,0.5); }
+
+    .price-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .price-features li {
+      font-size: 0.87rem;
+      color: var(--gray);
+      display: flex; align-items: center; gap: 0.5rem;
+    }
+
+    .price-card.featured .price-features li { color: rgba(255,255,255,0.65); }
+
+    .price-features li::before {
+      content: '✓';
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* CONTACT */
+    .contact-section {
+      background: var(--navy);
+      padding: 100px 5%;
+    }
+
+    .contact-inner {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .contact-inner h2 { color: var(--white); }
+    .contact-inner .section-sub {
+      color: rgba(255,255,255,0.55);
+      margin: 1rem auto 0;
+    }
+
+    .contact-form {
+      margin-top: 3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      text-align: left;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+    }
+
+    input, select, textarea {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: var(--white);
+      padding: 0.85rem 1rem;
+      font-size: 0.9rem;
+      font-family: 'Inter', sans-serif;
+      border-radius: 3px;
+      transition: border-color 0.2s;
+      width: 100%;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: rgba(255,255,255,0.25);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    select option { background: var(--navy); }
+
+    textarea { resize: vertical; min-height: 120px; }
+
+    .form-submit {
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #080F1E;
+      padding: 3rem 5%;
+      color: rgba(255,255,255,0.4);
+      font-size: 0.82rem;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-logo {
+      font-family: 'Syne', sans-serif;
+      font-size: 1rem;
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    .footer-logo span { color: var(--accent); }
+
+    .footer-links {
+      display: flex; gap: 1.5rem; list-style: none;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.4);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--accent); }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .why-grid, .form-row {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .nav-links { display: none; }
+
+      .hero { padding-top: 100px; }
+
+      .trust-inner { gap: 1.25rem; }
+
+      .hero-stats-row { flex-direction: column; }
+      .stat-divider { width: 100%; height: 1px; }
+
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">PristineEdge <span>Commercial</span></div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#story">Our Story</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#areas">Areas</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#jobs">Jobs</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <div class="hero-eyebrow">North East England's Commercial Cleaning Specialists</div>
+      <h1>Clean spaces.<br/><em>Sharper</em><br/>impressions.</h1>
+      <p class="hero-sub">Professional contract cleaning for offices, warehouses, schools and corporate buildings across Newcastle, Gateshead, and the wider North East. Reliable, insured, and built around your schedule.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Get a Free Quote</a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+      <div class="hero-stats-row">
+        <div class="stat-card-h">
+          <div class="stat-number-h">100%</div>
+          <div class="stat-label-h">Satisfaction Guarantee</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card-h">
+          <div class="stat-number-h">24hr</div>
+          <div class="stat-label-h">Response Time on All Enquiries</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-card-h">
+          <div class="stat-number-h">NE</div>
+          <div class="stat-label-h">North East Based & Operated</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item"><div class="trust-icon">✓</div> DBS Checked Staff</div>
+    <div class="trust-item"><div class="trust-icon">✓</div> Fully Insured</div>
+    <div class="trust-item"><div class="trust-icon">✓</div> No Long-Term Lock-In</div>
+    <div class="trust-item"><div class="trust-icon">✓</div> Eco-Friendly Products Available</div>
+    <div class="trust-item"><div class="trust-icon">✓</div> Out-of-Hours Cleaning</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">What We Do</div>
+      <h2>Cleaning services built<br/>for business</h2>
+      <p class="section-sub">Every service is delivered by trained, uniformed staff with a consistent approach — so your workplace always looks its best.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🏢</div>
+        <h3>Office & Workspace Cleaning</h3>
+        <p>Regular daily or weekly cleaning of desks, floors, kitchens, and communal areas. We work around your team's hours.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <h3>Deep Cleans</h3>
+        <p>One-off intensive cleans for new premises, end-of-tenancy, or annual refresh. Thorough, top-to-bottom.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🪟</div>
+        <h3>Window & Exterior Cleaning</h3>
+        <p>Internal and external window cleaning for offices of all sizes. First impressions start from the outside.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🚽</div>
+        <h3>Washroom & Hygiene Services</h3>
+        <p>Fully stocked and sanitised washrooms. We supply consumables and manage hygiene bins if needed.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📦</div>
+        <h3>Post-Construction Cleans</h3>
+        <p>Builders' cleans after refurbishments or fit-outs. We remove dust, debris, and residue — ready for use.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📋</div>
+        <h3>Contract Cleaning</h3>
+        <p>Ongoing cleaning contracts with full accountability — digital checklists, dedicated account manager, and flexible scheduling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section" id="why">
+  <div class="why-grid">
+    <div class="why-left">
+      <div class="section-eyebrow">Why PristineEdge</div>
+      <h2>Serious about the standard<br/>of your workplace</h2>
+      <p class="section-sub">We work with businesses that can't afford a cleaning company that cuts corners. Here's what sets us apart.</p>
+      <ul class="why-list">
+        <li><div class="why-check">✓</div> Same dedicated team assigned to your site every visit — no strangers showing up unannounced</li>
+        <li><div class="why-check">✓</div> Digital completion reports sent after every clean, so you always know the job's done</li>
+        <li><div class="why-check">✓</div> All staff are DBS checked, uniformed, and trained to our high standard</li>
+        <li><div class="why-check">✓</div> We provide all equipment and materials — nothing for you to manage</li>
+        <li><div class="why-check">✓</div> Dedicated account manager, not a call centre — a real person who knows your site</li>
+      </ul>
+    </div>
+    <div class="why-right">
+      <div class="highlight-box">
+        <h4>Local & Independent</h4>
+        <p>We're a North East business based in Newcastle, not a national franchise. We care about our reputation in this region and deliver the personal service that large chains simply can't match.</p>
+      </div>
+      <div class="highlight-box">
+        <h4>Flexible Contracts</h4>
+        <p>No 12-month lock-ins to start. We earn your trust before asking for long-term commitment. Most clients stay with us for years — because the service speaks for itself.</p>
+      </div>
+      <div class="highlight-box">
+        <h4>Green Cleaning Options</h4>
+        <p>Eco-certified, low-VOC cleaning products available on request — safer for your staff and better for the environment, without compromising on results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS COVERED -->
+<section class="areas-section" id="areas">
+  <div class="areas-inner">
+    <div class="section-eyebrow">Areas We Cover</div>
+    <h2>Proudly serving the<br/>North East of England</h2>
+    <p class="section-sub" style="margin: 1rem auto 0; max-width: 520px;">Based in Newcastle upon Tyne, we cover the full North East region. If you're not sure whether we reach you, just give us a call.</p>
+    <div class="areas-grid">
+      <div class="area-tag">📍 Newcastle upon Tyne</div>
+      <div class="area-tag">📍 Gateshead</div>
+      <div class="area-tag">📍 Sunderland</div>
+      <div class="area-tag">📍 Durham</div>
+      <div class="area-tag">📍 South Shields</div>
+      <div class="area-tag">📍 North Shields</div>
+      <div class="area-tag">📍 Jarrow</div>
+      <div class="area-tag">📍 Consett</div>
+      <div class="area-tag">📍 Hexham</div>
+      <div class="area-tag">📍 Cramlington</div>
+      <div class="area-tag">📍 Blyth</div>
+      <div class="area-tag">📍 Morpeth</div>
+      <div class="area-tag">📍 Peterlee</div>
+      <div class="area-tag">📍 Chester-le-Street</div>
+      <div class="area-tag">📍 Washington</div>
+      <div class="area-tag">📍 Seaham</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">Client Feedback</div>
+      <h2>What our clients say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Switched to PristineEdge six months ago and the difference is night and day. The office always looks immaculate and the team is incredibly professional."</blockquote>
+        <div class="testimonial-author">Sarah M.</div>
+        <div class="testimonial-co">Operations Manager — Newcastle city centre</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Reliable, thorough, and easy to deal with. We've had the same team for months — they know our building inside out. Exactly what you want from a cleaning company."</blockquote>
+        <div class="testimonial-author">James T.</div>
+        <div class="testimonial-co">Facilities Director — Gateshead</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"We needed a deep clean before a client visit with less than 48 hours notice. PristineEdge delivered without a problem. Couldn't recommend them highly enough."</blockquote>
+        <div class="testimonial-author">Rachel H.</div>
+        <div class="testimonial-co">Office Manager — Sunderland</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing" style="background: var(--off-white); padding: 100px 5%;">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">Contract Pricing</div>
+      <h2>Transparent pricing —<br/>all contracts negotiable</h2>
+      <p class="section-sub">Every contract is tailored to your premises, frequency, and requirements. The prices below are starting guides — we're always happy to discuss and find something that works for your budget.</p>
+    </div>
+
+    <!-- Negotiable notice -->
+    <div style="background: var(--navy); border-left: 4px solid var(--accent); padding: 1.25rem 1.75rem; border-radius: 4px; margin-bottom: 3rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+      <span style="font-size: 1.5rem;">🤝</span>
+      <div>
+        <div style="font-weight: 700; color: var(--white); font-size: 0.95rem;">All prices are negotiable</div>
+        <div style="color: rgba(255,255,255,0.55); font-size: 0.85rem; margin-top: 0.2rem;">Long-term contracts, multiple sites, and larger premises all qualify for reduced rates. Contact us and we'll build a package that fits.</div>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>🏢 Office — Weekly</h3>
+        <div class="price-amount">From £180</div>
+        <div class="price-period">per month · price negotiable</div>
+        <ul class="price-features">
+          <li>Weekly scheduled visit</li>
+          <li>All cleaning materials included</li>
+          <li>Up to 1,500 sq ft</li>
+          <li>Digital completion report</li>
+          <li>Flexible AM/PM/evening scheduling</li>
+        </ul>
+        <a href="#contact" class="btn-outline" style="display:block; text-align:center; border-color: var(--light-gray); color: var(--navy); font-size:0.82rem;">Discuss Pricing</a>
+      </div>
+      <div class="price-card featured">
+        <div class="price-badge">Most Popular</div>
+        <h3>🏢 Office — Daily Contract</h3>
+        <div class="price-amount">From £550</div>
+        <div class="price-period">per month · price negotiable</div>
+        <ul class="price-features">
+          <li>5 days per week</li>
+          <li>Dedicated cleaning team</li>
+          <li>All materials & equipment included</li>
+          <li>Dedicated account manager</li>
+          <li>Digital reports & quality checklist</li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="display:block; text-align:center; font-size:0.82rem;">Discuss Pricing</a>
+      </div>
+      <div class="price-card">
+        <h3>🏭 Warehouse Cleaning</h3>
+        <div class="price-amount">From £320</div>
+        <div class="price-period">per month · price negotiable</div>
+        <ul class="price-features">
+          <li>Floor scrubbing & sweeping</li>
+          <li>Loading bay & dock areas</li>
+          <li>Welfare facilities & toilets</li>
+          <li>COSHH-compliant chemicals</li>
+          <li>Weekend & out-of-hours available</li>
+        </ul>
+        <a href="#contact" class="btn-outline" style="display:block; text-align:center; border-color: var(--light-gray); color: var(--navy); font-size:0.82rem;">Discuss Pricing</a>
+      </div>
+      <div class="price-card">
+        <h3>🏫 School Cleaning</h3>
+        <div class="price-amount">From £480</div>
+        <div class="price-period">per month · price negotiable</div>
+        <ul class="price-features">
+          <li>Classrooms, corridors & halls</li>
+          <li>Toilets & changing areas</li>
+          <li>Kitchen & canteen areas</li>
+          <li>All staff DBS checked</li>
+          <li>Term-time or year-round contracts</li>
+        </ul>
+        <a href="#contact" class="btn-outline" style="display:block; text-align:center; border-color: var(--light-gray); color: var(--navy); font-size:0.82rem;">Discuss Pricing</a>
+      </div>
+      <div class="price-card">
+        <h3>✨ One-Off Deep Clean</h3>
+        <div class="price-amount">From £295</div>
+        <div class="price-period">one-off · price negotiable</div>
+        <ul class="price-features">
+          <li>Full top-to-bottom deep clean</li>
+          <li>All surfaces, fixtures & floors</li>
+          <li>Kitchen & washrooms</li>
+          <li>Post-clean walkthrough included</li>
+          <li>Available 7 days a week</li>
+        </ul>
+        <a href="#contact" class="btn-outline" style="display:block; text-align:center; border-color: var(--light-gray); color: var(--navy); font-size:0.82rem;">Discuss Pricing</a>
+      </div>
+      <div class="price-card">
+        <h3>⚠️ Hazardous / Specialist</h3>
+        <div class="price-amount">POA</div>
+        <div class="price-period">bespoke quote · fully negotiable</div>
+        <ul class="price-features">
+          <li>Biohazard & trauma cleaning</li>
+          <li>Chemical spillage response</li>
+          <li>Industrial decontamination</li>
+          <li>Fully risk-assessed & PPE equipped</li>
+          <li>Emergency call-out available</li>
+        </ul>
+        <a href="#contact" class="btn-outline" style="display:block; text-align:center; border-color: var(--light-gray); color: var(--navy); font-size:0.82rem;">Request a Quote</a>
+      </div>
+    </div>
+
+    <p style="text-align: center; color: var(--gray); font-size: 0.82rem; margin-top: 2rem;">* All prices exclude VAT. Multi-site and long-term contract discounts available on request.</p>
+  </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="section" id="story" style="background: var(--navy); padding: 100px 5%;">
+  <div class="section-inner">
+
+    <!-- Header -->
+    <div style="text-align: center; margin-bottom: 4rem;">
+      <div class="section-eyebrow" style="color: var(--accent);">Our Story</div>
+      <h2 style="color: var(--white);">Built in 2026. Built for the North East.</h2>
+      <p style="font-size: 1rem; color: rgba(255,255,255,0.5); margin-top: 1rem; max-width: 580px; margin-left: auto; margin-right: auto; line-height: 1.7;">Founded in Newcastle upon Tyne by Kai Nicholson and Courtney Laurie Louise — two people who turned hands-on cleaning experience into a company with a bigger mission.</p>
+    </div>
+
+    <!-- LEFT TO RIGHT: 4 story cards -->
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-bottom: 3rem;">
+
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-top: 3px solid var(--accent); border-radius: 6px; padding: 1.75rem; position: relative;">
+        <div style="font-size: 1.8rem; margin-bottom: 1rem;">💡</div>
+        <div style="font-size: 0.65rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem;">The Idea</div>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.65); line-height: 1.7;">Kai had the idea straight from working in cleaning himself. Rather than staying in a job with no ceiling, he had the ambition to take that knowledge and build something better — a company that set a real standard.</p>
+      </div>
+
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-top: 3px solid var(--accent); border-radius: 6px; padding: 1.75rem;">
+        <div style="font-size: 1.8rem; margin-bottom: 1rem;">🤝</div>
+        <div style="font-size: 0.65rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem;">The Partnership</div>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.65); line-height: 1.7;">Courtney joined as Co-Founder, bringing 3 years of real commercial cleaning experience with her. Her operational knowledge and drive to build something meaningful made PristineEdge possible from day one.</p>
+      </div>
+
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-top: 3px solid var(--accent); border-radius: 6px; padding: 1.75rem;">
+        <div style="font-size: 1.8rem; margin-bottom: 1rem;">🎯</div>
+        <div style="font-size: 0.65rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem;">The Mission</div>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.65); line-height: 1.7;">PristineEdge was built for two reasons: to deliver a cleaning service the North East could rely on, and to give people in their generation — especially those overlooked by other employers — real skills, real training, and a real path forward.</p>
+      </div>
+
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-top: 3px solid var(--accent); border-radius: 6px; padding: 1.75rem;">
+        <div style="font-size: 1.8rem; margin-bottom: 1rem;">🚀</div>
+        <div style="font-size: 0.65rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem;">The Goal</div>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.65); line-height: 1.7;">To grow into every corner of the North East and prove that a locally run business can out-compete national chains — through better people, better training, and a genuine care for every client and every member of the team.</p>
+      </div>
+
+    </div>
+
+    <!-- LEFT TO RIGHT: 5 mission points -->
+    <div style="background: rgba(200,168,75,0.06); border: 1px solid rgba(200,168,75,0.2); border-radius: 6px; padding: 2.5rem;">
+      <div style="font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; color: var(--accent); margin-bottom: 1.5rem; text-align: center;">What we stand for</div>
+      <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem;">
+        <div style="text-align: center;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.6rem;">🧹</div>
+          <div style="font-size: 0.78rem; color: rgba(255,255,255,0.7); line-height: 1.55;">The most reliable cleaning service in the North East</div>
+        </div>
+        <div style="text-align: center;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.6rem;">👷</div>
+          <div style="font-size: 0.78rem; color: rgba(255,255,255,0.7); line-height: 1.55;">Real jobs and real skills for our generation</div>
+        </div>
+        <div style="text-align: center;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.6rem;">📈</div>
+          <div style="font-size: 0.78rem; color: rgba(255,255,255,0.7); line-height: 1.55;">A company where every employee can grow and progress</div>
+        </div>
+        <div style="text-align: center;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.6rem;">🏆</div>
+          <div style="font-size: 0.78rem; color: rgba(255,255,255,0.7); line-height: 1.55;">Beating national chains through local quality and care</div>
+        </div>
+        <div style="text-align: center;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.6rem;">📍</div>
+          <div style="font-size: 0.78rem; color: rgba(255,255,255,0.7); line-height: 1.55;">Proudly North East — always</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 4-TAB INFO SECTION -->
+<section class="section" id="about" style="background: var(--off-white); padding: 100px 5%;">
+  <div class="section-inner">
+
+    <!-- Tab bar -->
+    <div style="display: flex; border: 1px solid var(--light-gray); border-radius: 6px; overflow: hidden; margin-bottom: 3rem; background: var(--white);">
+      <button onclick="showMainTab('founders')" id="mtab-founders" style="flex:1; padding:1rem 0.75rem; background:var(--navy); color:var(--white); border:none; cursor:pointer; font-family:'Syne',sans-serif; font-weight:700; font-size:0.82rem; border-right:1px solid var(--light-gray); transition:background 0.2s;">👥 Founders</button>
+      <button onclick="showMainTab('jobs')" id="mtab-jobs" style="flex:1; padding:1rem 0.75rem; background:var(--white); color:var(--navy); border:none; cursor:pointer; font-family:'Syne',sans-serif; font-weight:700; font-size:0.82rem; border-right:1px solid var(--light-gray); transition:background 0.2s;">💼 Jobs</button>
+      <button onclick="showMainTab('hs')" id="mtab-hs" style="flex:1; padding:1rem 0.75rem; background:var(--white); color:var(--navy); border:none; cursor:pointer; font-family:'Syne',sans-serif; font-weight:700; font-size:0.82rem; transition:background 0.2s;">⚠️ Health & Safety</button>
+    </div>
+
+    <!-- ===== FOUNDERS TAB ===== -->
+    <div id="mpanel-founders">
+      <div class="section-header">
+        <div class="section-eyebrow">Who We Are</div>
+        <h2>Meet the founders<br/>behind PristineEdge</h2>
+        <p class="section-sub">Built from the ground up by two people who believe North East businesses and North East workers deserve better.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem; max-width:900px;">
+        <div style="background:var(--white); border:1px solid var(--light-gray); border-top:4px solid var(--navy); border-radius:6px; padding:2.5rem;">
+          <div style="width:72px;height:72px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--accent);margin-bottom:1.25rem;">KN</div>
+          <div style="font-size:0.68rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:0.4rem;">Co-Founder & Managing Director</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--navy);margin-bottom:1rem;">Kai Nicholson</h3>
+          <p style="font-size:0.88rem;color:var(--gray);line-height:1.75;">Kai had the idea for PristineEdge straight from his own experience working in cleaning. Rather than staying in a job with no ceiling, he had the ambition to take that hands-on knowledge and build something better — a company that could set a higher standard and create real opportunities for people around him. As Managing Director, Kai leads business development, client relationships, and overall operations, making sure every contract runs smoothly from day one. His background in cleaning means he understands exactly what good looks like — and he holds every member of the team to that standard.</p>
+          <div style="margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+            <span style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.7rem;font-weight:600;padding:0.25rem 0.65rem;border-radius:3px;">Operations</span>
+            <span style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.7rem;font-weight:600;padding:0.25rem 0.65rem;border-radius:3px;">Client Relations</span>
+            <span style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.7rem;font-weight:600;padding:0.25rem 0.65rem;border-radius:3px;">Business Development</span>
+          </div>
+        </div>
+        <div style="background:var(--white); border:1px solid var(--light-gray); border-top:4px solid var(--accent); border-radius:6px; padding:2.5rem;">
+          <div style="width:72px;height:72px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--navy);margin-bottom:1.25rem;">CL</div>
+          <div style="font-size:0.68rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:0.4rem;">Co-Founder & Managing Director · Operations & Stock</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--navy);margin-bottom:1rem;">Courtney Laurie Louise</h3>
+          <p style="font-size:0.88rem;color:var(--gray);line-height:1.75;">Courtney brings 3 years of hands-on experience working inside a commercial cleaning company — which means she knows exactly how the industry works, what clients expect, and what it takes to run a tight, professional operation. That experience is the backbone of how PristineEdge operates day to day. As Operations Manager and Co-Founder, Courtney oversees staff training, scheduling, quality control, and COSHH compliance — ensuring every site is cleaned to the highest standard, every single time. She also manages all stock and supplies across every contract, keeping product inventory on track and making sure every site always has what it needs. Courtney's real-world knowledge gives PristineEdge an edge that businesses and staff both feel immediately.</p>
+          <div style="margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+            <span style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.7rem;font-weight:600;padding:0.25rem 0.65rem;border-radius:3px;">Staff Training</span>
+            <span style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.7rem;font-weight:600;padding:0.25rem 0.65rem;border-radius:3px;">Quality Control</span>
+            <span style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.7rem;font-weight:600;padding:0.25rem 0.65rem;border-radius:3px;">COSHH Compliance</span>
+            <span style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.7rem;font-weight:600;padding:0.25rem 0.65rem;border-radius:3px;">Stock Management</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== JOBS TAB ===== -->
+    <div id="mpanel-jobs" style="display:none;">
+      <div class="section-header">
+        <div class="section-eyebrow">Job Opportunities</div>
+        <h2>Find jobs near you<br/>across the North East</h2>
+        <p class="section-sub">Search by your area to see what's coming up near you. Job listings are being added — register your interest now and we'll contact you when a role opens in your area.</p>
+      </div>
+
+      <!-- Search bar -->
+      <div style="background:var(--white);border:2px solid var(--navy);border-radius:8px;padding:1.75rem 2rem;margin-bottom:2.5rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:center;">
+        <div style="flex:1;min-width:220px;">
+          <label style="font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gray);display:block;margin-bottom:0.4rem;">Search by area or postcode</label>
+          <input id="job-search-input" type="text" placeholder="e.g. Newcastle, Gateshead, NE1..." onkeyup="filterJobs()" style="width:100%;padding:0.75rem 1rem;border:1px solid var(--light-gray);border-radius:4px;font-size:0.9rem;font-family:'Inter',sans-serif;color:var(--navy);outline:none;" />
+        </div>
+        <div style="min-width:180px;">
+          <label style="font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gray);display:block;margin-bottom:0.4rem;">Job type</label>
+          <select id="job-type-filter" onchange="filterJobs()" style="width:100%;padding:0.75rem 1rem;border:1px solid var(--light-gray);border-radius:4px;font-size:0.9rem;font-family:'Inter',sans-serif;color:var(--navy);background:var(--white);outline:none;">
+            <option value="">All job types</option>
+            <option value="office">Office Cleaning</option>
+            <option value="warehouse">Warehouse / Industrial</option>
+            <option value="school">School Cleaning</option>
+            <option value="supervisor">Supervisor</option>
+            <option value="hazardous">Hazardous / Specialist</option>
+          </select>
+        </div>
+        <div style="padding-top:1.4rem;">
+          <button onclick="filterJobs()" style="background:var(--navy);color:var(--white);border:none;padding:0.75rem 1.5rem;border-radius:4px;font-family:'Syne',sans-serif;font-weight:700;font-size:0.85rem;cursor:pointer;">Search →</button>
+        </div>
+      </div>
+
+      <!-- Area quick-links -->
+      <div style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-bottom:2.5rem;">
+        <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gray);align-self:center;margin-right:0.5rem;">Quick search:</div>
+        <button onclick="quickSearch('Newcastle')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Newcastle</button>
+        <button onclick="quickSearch('Gateshead')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Gateshead</button>
+        <button onclick="quickSearch('Sunderland')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Sunderland</button>
+        <button onclick="quickSearch('Durham')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Durham</button>
+        <button onclick="quickSearch('South Shields')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">South Shields</button>
+        <button onclick="quickSearch('North Shields')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">North Shields</button>
+        <button onclick="quickSearch('Jarrow')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Jarrow</button>
+        <button onclick="quickSearch('Washington')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Washington</button>
+        <button onclick="quickSearch('Morpeth')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Morpeth</button>
+        <button onclick="quickSearch('Hexham')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Hexham</button>
+        <button onclick="quickSearch('Cramlington')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Cramlington</button>
+        <button onclick="quickSearch('Consett')" style="background:var(--off-white);border:1px solid var(--light-gray);color:var(--navy);font-size:0.8rem;font-weight:600;padding:0.4rem 1rem;border-radius:100px;cursor:pointer;transition:all 0.15s;">Consett</button>
+      </div>
+
+      <!-- Results count -->
+      <div id="jobs-result-count" style="font-size:0.82rem;color:var(--gray);margin-bottom:1.5rem;"></div>
+
+      <!-- Job cards (coming soon) -->
+      <div id="jobs-list" style="display:flex;flex-direction:column;gap:1.25rem;margin-bottom:2.5rem;">
+
+        <!-- Coming Soon card — Newcastle Office -->
+        <div class="job-card" data-area="newcastle" data-type="office" style="background:var(--white);border:1px solid var(--light-gray);border-radius:6px;overflow:hidden;">
+          <div style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div style="display:flex;align-items:center;gap:1rem;">
+              <div style="width:44px;height:44px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;">🧹</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);">Commercial Office Cleaner</div>
+                <div style="font-size:0.8rem;color:var(--gray);margin-top:0.15rem;">📍 Newcastle upon Tyne · £8–£10/hr · 2–4 hrs/day Mon–Fri</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+              <span style="background:#fef9ec;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px;letter-spacing:0.05em;">🕐 Coming Soon</span>
+              <span style="background:#f0fdf4;border:1px solid #bbf7d0;color:#16a34a;font-size:0.72rem;font-weight:600;padding:0.3rem 0.8rem;border-radius:100px;">✓ No DBS</span>
+              <a href="#contact" style="background:var(--navy);color:var(--white);font-size:0.78rem;font-weight:700;padding:0.5rem 1.2rem;border-radius:3px;text-decoration:none;">Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon card — Gateshead Office -->
+        <div class="job-card" data-area="gateshead" data-type="office" style="background:var(--white);border:1px solid var(--light-gray);border-radius:6px;overflow:hidden;">
+          <div style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div style="display:flex;align-items:center;gap:1rem;">
+              <div style="width:44px;height:44px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;">🧹</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);">Commercial Office Cleaner</div>
+                <div style="font-size:0.8rem;color:var(--gray);margin-top:0.15rem;">📍 Gateshead · £8–£10/hr · 2–4 hrs/day Mon–Fri</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+              <span style="background:#fef9ec;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px;letter-spacing:0.05em;">🕐 Coming Soon</span>
+              <span style="background:#f0fdf4;border:1px solid #bbf7d0;color:#16a34a;font-size:0.72rem;font-weight:600;padding:0.3rem 0.8rem;border-radius:100px;">✓ No DBS</span>
+              <a href="#contact" style="background:var(--navy);color:var(--white);font-size:0.78rem;font-weight:700;padding:0.5rem 1.2rem;border-radius:3px;text-decoration:none;">Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon card — Gateshead Warehouse -->
+        <div class="job-card" data-area="gateshead" data-type="warehouse" style="background:var(--white);border:1px solid var(--light-gray);border-radius:6px;overflow:hidden;">
+          <div style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div style="display:flex;align-items:center;gap:1rem;">
+              <div style="width:44px;height:44px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;">🏭</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);">Industrial / Warehouse Cleaner</div>
+                <div style="font-size:0.8rem;color:var(--gray);margin-top:0.15rem;">📍 Gateshead · £8–£10/hr · 2–4 hrs/day Mon–Fri</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+              <span style="background:#fef9ec;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px;letter-spacing:0.05em;">🕐 Coming Soon</span>
+              <span style="background:#f0fdf4;border:1px solid #bbf7d0;color:#16a34a;font-size:0.72rem;font-weight:600;padding:0.3rem 0.8rem;border-radius:100px;">✓ No DBS</span>
+              <a href="#contact" style="background:var(--navy);color:var(--white);font-size:0.78rem;font-weight:700;padding:0.5rem 1.2rem;border-radius:3px;text-decoration:none;">Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon card — Washington Warehouse -->
+        <div class="job-card" data-area="washington" data-type="warehouse" style="background:var(--white);border:1px solid var(--light-gray);border-radius:6px;overflow:hidden;">
+          <div style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div style="display:flex;align-items:center;gap:1rem;">
+              <div style="width:44px;height:44px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;">🏭</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);">Industrial / Warehouse Cleaner</div>
+                <div style="font-size:0.8rem;color:var(--gray);margin-top:0.15rem;">📍 Washington · £8–£10/hr · 2–4 hrs/day Mon–Fri</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+              <span style="background:#fef9ec;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px;letter-spacing:0.05em;">🕐 Coming Soon</span>
+              <span style="background:#f0fdf4;border:1px solid #bbf7d0;color:#16a34a;font-size:0.72rem;font-weight:600;padding:0.3rem 0.8rem;border-radius:100px;">✓ No DBS</span>
+              <a href="#contact" style="background:var(--navy);color:var(--white);font-size:0.78rem;font-weight:700;padding:0.5rem 1.2rem;border-radius:3px;text-decoration:none;">Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon card — Sunderland Warehouse -->
+        <div class="job-card" data-area="sunderland" data-type="warehouse" style="background:var(--white);border:1px solid var(--light-gray);border-radius:6px;overflow:hidden;">
+          <div style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div style="display:flex;align-items:center;gap:1rem;">
+              <div style="width:44px;height:44px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;">🏭</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);">Industrial / Warehouse Cleaner</div>
+                <div style="font-size:0.8rem;color:var(--gray);margin-top:0.15rem;">📍 Sunderland · £8–£10/hr · 2–4 hrs/day Mon–Fri</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+              <span style="background:#fef9ec;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px;letter-spacing:0.05em;">🕐 Coming Soon</span>
+              <span style="background:#f0fdf4;border:1px solid #bbf7d0;color:#16a34a;font-size:0.72rem;font-weight:600;padding:0.3rem 0.8rem;border-radius:100px;">✓ No DBS</span>
+              <a href="#contact" style="background:var(--navy);color:var(--white);font-size:0.78rem;font-weight:700;padding:0.5rem 1.2rem;border-radius:3px;text-decoration:none;">Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon card — Newcastle School -->
+        <div class="job-card" data-area="newcastle" data-type="school" style="background:var(--white);border:1px solid var(--light-gray);border-radius:6px;overflow:hidden;">
+          <div style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div style="display:flex;align-items:center;gap:1rem;">
+              <div style="width:44px;height:44px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;">🏫</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);">School Site Cleaner</div>
+                <div style="font-size:0.8rem;color:var(--gray);margin-top:0.15rem;">📍 Newcastle · £8–£10/hr · 2–4 hrs/day Mon–Fri</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+              <span style="background:#fef9ec;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px;letter-spacing:0.05em;">🕐 Coming Soon</span>
+              <span style="background:#fffbeb;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:600;padding:0.3rem 0.8rem;border-radius:100px;">⚠ Enhanced DBS</span>
+              <a href="#contact" style="background:var(--navy);color:var(--white);font-size:0.78rem;font-weight:700;padding:0.5rem 1.2rem;border-radius:3px;text-decoration:none;">Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon card — Durham School -->
+        <div class="job-card" data-area="durham" data-type="school" style="background:var(--white);border:1px solid var(--light-gray);border-radius:6px;overflow:hidden;">
+          <div style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div style="display:flex;align-items:center;gap:1rem;">
+              <div style="width:44px;height:44px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;">🏫</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);">School Site Cleaner</div>
+                <div style="font-size:0.8rem;color:var(--gray);margin-top:0.15rem;">📍 Durham · £8–£10/hr · 2–4 hrs/day Mon–Fri</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+              <span style="background:#fef9ec;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px;letter-spacing:0.05em;">🕐 Coming Soon</span>
+              <span style="background:#fffbeb;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:600;padding:0.3rem 0.8rem;border-radius:100px;">⚠ Enhanced DBS</span>
+              <a href="#contact" style="background:var(--navy);color:var(--white);font-size:0.78rem;font-weight:700;padding:0.5rem 1.2rem;border-radius:3px;text-decoration:none;">Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon card — Newcastle Supervisor -->
+        <div class="job-card" data-area="newcastle" data-type="supervisor" style="background:var(--white);border:1px solid var(--light-gray);border-radius:6px;overflow:hidden;">
+          <div style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div style="display:flex;align-items:center;gap:1rem;">
+              <div style="width:44px;height:44px;background:var(--off-white);border:1px solid var(--light-gray);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;">⭐</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);">Cleaning Supervisor</div>
+                <div style="font-size:0.8rem;color:var(--gray);margin-top:0.15rem;">📍 Newcastle · £9–£10/hr · 2–4 hrs/day Mon–Fri</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+              <span style="background:#fef9ec;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px;letter-spacing:0.05em;">🕐 Coming Soon</span>
+              <span style="background:#fffbeb;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:600;padding:0.3rem 0.8rem;border-radius:100px;">⚠ Standard DBS</span>
+              <a href="#contact" style="background:var(--navy);color:var(--white);font-size:0.78rem;font-weight:700;padding:0.5rem 1.2rem;border-radius:3px;text-decoration:none;">Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon card — North East Hazardous -->
+        <div class="job-card" data-area="newcastle gateshead sunderland durham south shields north shields jarrow washington morpeth hexham cramlington consett" data-type="hazardous" style="background:var(--white);border:1px solid var(--light-gray);border-radius:6px;overflow:hidden;">
+          <div style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div style="display:flex;align-items:center;gap:1rem;">
+              <div style="width:44px;height:44px;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;">⚠️</div>
+              <div>
+                <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);">Hazardous Cleaning Operative</div>
+                <div style="font-size:0.8rem;color:var(--gray);margin-top:0.15rem;">📍 North East wide · £9–£10/hr · 2–4 hrs/day Mon–Fri</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+              <span style="background:#fef9ec;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:700;padding:0.3rem 0.8rem;border-radius:100px;letter-spacing:0.05em;">🕐 Coming Soon</span>
+              <span style="background:#fffbeb;border:1px solid #fde68a;color:#92400e;font-size:0.72rem;font-weight:600;padding:0.3rem 0.8rem;border-radius:100px;">⚠ Standard DBS</span>
+              <a href="#contact" style="background:var(--navy);color:var(--white);font-size:0.78rem;font-weight:700;padding:0.5rem 1.2rem;border-radius:3px;text-decoration:none;">Register Interest</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- No results message -->
+      <div id="no-jobs-msg" style="display:none;text-align:center;padding:3rem 2rem;background:var(--white);border:1px solid var(--light-gray);border-radius:6px;">
+        <div style="font-size:2rem;margin-bottom:1rem;">📍</div>
+        <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:0.5rem;">No listings found for that area yet</div>
+        <p style="font-size:0.87rem;color:var(--gray);line-height:1.65;max-width:400px;margin:0 auto 1.5rem;">We're expanding across the North East. Register your interest below and we'll reach out as soon as a role opens near you.</p>
+        <a href="#contact" style="background:var(--accent);color:var(--navy);font-size:0.85rem;font-weight:700;padding:0.75rem 1.75rem;border-radius:3px;text-decoration:none;display:inline-block;">Register Your Interest →</a>
+      </div>
+
+      <!-- Benefits bar -->
+      <div style="background:var(--navy);border-radius:6px;padding:2rem;margin-top:1rem;">
+        <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:var(--white);margin-bottom:1rem;">Every role includes:</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.75rem;">
+          <div style="display:flex;gap:0.6rem;"><div style="color:var(--accent);">✓</div><div style="font-size:0.83rem;color:rgba(255,255,255,0.6);">Full induction & training on day one</div></div>
+          <div style="display:flex;gap:0.6rem;"><div style="color:var(--accent);">✓</div><div style="font-size:0.83rem;color:rgba(255,255,255,0.6);">Uniform & all PPE provided</div></div>
+          <div style="display:flex;gap:0.6rem;"><div style="color:var(--accent);">✓</div><div style="font-size:0.83rem;color:rgba(255,255,255,0.6);">COSHH training & certification</div></div>
+          <div style="display:flex;gap:0.6rem;"><div style="color:var(--accent);">✓</div><div style="font-size:0.83rem;color:rgba(255,255,255,0.6);">Minimum 2–4 hrs/day Mon–Fri</div></div>
+          <div style="display:flex;gap:0.6rem;"><div style="color:var(--accent);">✓</div><div style="font-size:0.83rem;color:rgba(255,255,255,0.6);">DBS cost fully covered by us</div></div>
+          <div style="display:flex;gap:0.6rem;"><div style="color:var(--accent);">✓</div><div style="font-size:0.83rem;color:rgba(255,255,255,0.6);">Clear path to progression</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== HEALTH & SAFETY TAB (moved up, COSHH removed) ===== -->
+    <!-- ===== HEALTH & SAFETY TAB (moved up, COSHH removed) ===== -->
+    <div id="mpanel-hs" style="display:none;">
+      <div class="section-header">
+        <div class="section-eyebrow">Health & Safety</div>
+        <h2>Our health & safety<br/>commitment</h2>
+        <p class="section-sub">Health and safety is not a box to tick at PristineEdge — it is built into every shift, every site, and every member of staff from day one.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-bottom:2.5rem;">
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-top:3px solid var(--navy);border-radius:4px;padding:2rem;">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem;">📝</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.75rem;">Workplace Health, Safety & Welfare Regulations 1992</h3>
+          <p style="font-size:0.84rem;color:var(--gray);line-height:1.65;">UK law requires employers to maintain clean, safe workplaces. PristineEdge ensures all client sites we work on meet the cleanliness standards set out in these regulations. Our cleaning programmes are designed with legal compliance in mind — not just hygiene.</p>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-top:3px solid var(--navy);border-radius:4px;padding:2rem;">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem;">⚠️</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.75rem;">Slip, Trip & Fall Prevention</h3>
+          <p style="font-size:0.84rem;color:var(--gray);line-height:1.65;">Wet floors are one of the leading causes of workplace accidents. Our team always deploys wet floor signage when mopping, works in sections to minimise wet surface time, and uses microfibre techniques that dry faster. We report any flooring hazards we identify to site managers.</p>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-top:3px solid var(--navy);border-radius:4px;padding:2rem;">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem;">💪</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.75rem;">Manual Handling Training</h3>
+          <p style="font-size:0.84rem;color:var(--gray);line-height:1.65;">Every member of staff completes manual handling training before their first shift. This covers safe lifting and carrying techniques, how to use trolleys and equipment to reduce strain, and when to ask for assistance with heavy loads. This protects both our staff and your premises.</p>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-top:3px solid var(--navy);border-radius:4px;padding:2rem;">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem;">🔒</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.75rem;">Lone Working Safety</h3>
+          <p style="font-size:0.84rem;color:var(--gray);line-height:1.65;">Many of our shifts involve operatives working alone in premises outside office hours. We have lone working procedures in place — including check-in/check-out systems, emergency contact protocols, and clear guidance on what to do if staff feel unsafe on site at any point.</p>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-top:3px solid var(--navy);border-radius:4px;padding:2rem;">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem;">🦺</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.75rem;">PPE Standards & Compliance</h3>
+          <p style="font-size:0.84rem;color:var(--gray);line-height:1.65;">All personal protective equipment is provided by PristineEdge, maintained in good condition, and replaced when worn. Staff are trained on correct selection and use before deployment. Wearing required PPE is not optional on a PristineEdge site — it is a condition of working with us.</p>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-top:3px solid var(--navy);border-radius:4px;padding:2rem;">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem;">📊</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.75rem;">Site Risk Assessments</h3>
+          <p style="font-size:0.84rem;color:var(--gray);line-height:1.65;">Before we begin any new contract, a full site risk assessment is completed and shared with the client. This identifies potential hazards specific to that premises, outlines control measures, and forms part of our method statement. Risk assessments are reviewed regularly and updated if the site changes.</p>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-top:3px solid var(--navy);border-radius:4px;padding:2rem;">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem;">🏫</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.75rem;">Schools: Safeguarding & Child Protection</h3>
+          <p style="font-size:0.84rem;color:var(--gray);line-height:1.65;">All staff working in schools hold an Enhanced DBS check. They also receive child safeguarding awareness training covering appropriate conduct around pupils, reporting concerns, understanding boundaries, and following the school's own safeguarding policy. This is non-negotiable for any school contract we hold.</p>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-top:3px solid var(--navy);border-radius:4px;padding:2rem;">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem;">🏭</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.75rem;">Warehouses: HSE Compliance</h3>
+          <p style="font-size:0.84rem;color:var(--gray);line-height:1.65;">Industrial sites carry additional risk — forklifts, racking systems, heavy loads, and chemical storage. Our operatives are briefed on site-specific hazards before starting each industrial contract and follow strict exclusion zone rules and high-visibility protocols when working alongside operational warehouse activity.</p>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--light-gray);border-top:3px solid var(--navy);border-radius:4px;padding:2rem;">
+          <div style="font-size:1.5rem;margin-bottom:0.75rem;">🔖</div>
+          <h3 style="font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--navy);margin-bottom:0.75rem;">RIDDOR & Incident Reporting</h3>
+          <p style="font-size:0.84rem;color:var(--gray);line-height:1.65;">All staff are trained on the Reporting of Injuries, Diseases and Dangerous Occurrences Regulations (RIDDOR). Any accident, near-miss, or dangerous occurrence on a PristineEdge site is reported, recorded, and investigated. Clients are informed promptly and prevention measures are put in place to stop recurrence.</p>
+        </div>
+      </div>
+      <div style="background:var(--navy);border-radius:6px;padding:2rem 2.5rem;display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center;flex-wrap:wrap;">
+        <div style="font-size:2.5rem;">🛡️</div>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--white);margin-bottom:0.4rem;">£50,000 Public Liability Insurance</div>
+          <p style="font-size:0.87rem;color:rgba(255,255,255,0.55);line-height:1.65;">PristineEdge carries £50,000 public liability insurance on all contracts. This protects our clients in the unlikely event of damage or injury caused by our team on their premises. Full documentation available on request before any contract begins.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+function showMainTab(tab) {
+  var tabs = ['founders','jobs','hs'];
+  tabs.forEach(function(t) {
+    var panel = document.getElementById('mpanel-' + t);
+    var btn = document.getElementById('mtab-' + t);
+    if (panel) panel.style.display = t === tab ? 'block' : 'none';
+    if (btn) {
+      btn.style.background = t === tab ? 'var(--navy)' : 'var(--white)';
+      btn.style.color = t === tab ? 'var(--white)' : 'var(--navy)';
+    }
+  });
+}
+function showTab(tab) { showMainTab(tab === 'founders' ? 'founders' : 'jobs'); }
+
+function filterJobs() {
+  var search = (document.getElementById('job-search-input').value || '').toLowerCase().trim();
+  var type = (document.getElementById('job-type-filter').value || '').toLowerCase();
+  var cards = document.querySelectorAll('.job-card');
+  var visible = 0;
+  cards.forEach(function(card) {
+    var area = (card.getAttribute('data-area') || '').toLowerCase();
+    var jobType = (card.getAttribute('data-type') || '').toLowerCase();
+    var areaMatch = !search || area.indexOf(search) !== -1;
+    var typeMatch = !type || jobType === type;
+    if (areaMatch && typeMatch) {
+      card.style.display = 'block';
+      visible++;
+    } else {
+      card.style.display = 'none';
+    }
+  });
+  var countEl = document.getElementById('jobs-result-count');
+  var noMsg = document.getElementById('no-jobs-msg');
+  if (search || type) {
+    countEl.textContent = visible + ' listing' + (visible !== 1 ? 's' : '') + ' found' + (search ? ' near "' + search + '"' : '') + (type ? ' for ' + type + ' roles' : '');
+    noMsg.style.display = visible === 0 ? 'block' : 'none';
+  } else {
+    countEl.textContent = '';
+    noMsg.style.display = 'none';
+  }
+}
+
+function quickSearch(area) {
+  document.getElementById('job-search-input').value = area;
+  filterJobs();
+  showMainTab('jobs');
+  document.getElementById('about').scrollIntoView({behavior:'smooth'});
+}
+</script>
+<section class="section" id="why-cleaning" style="background: var(--white); padding: 100px 5%;">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow">Business Impact</div>
+      <h2>Why commercial cleaning<br/>matters for your business</h2>
+      <p class="section-sub">A clean workplace isn't just about appearances. It directly affects your staff, your clients, your legal obligations, and your bottom line.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 3rem;">
+      <div style="background: var(--off-white); border: 1px solid var(--light-gray); border-top: 3px solid var(--navy); border-radius: 4px; padding: 2rem;">
+        <div style="font-size: 2rem; margin-bottom: 1rem;">🏥</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.75rem;">Staff Health & Wellbeing</h3>
+        <p style="font-size: 0.87rem; color: var(--gray); line-height: 1.7;">Dirty workplaces breed bacteria, viruses, and allergens. Regular professional cleaning reduces illness, lowers sick days, and creates an environment where people feel valued. Studies show employees in clean offices report higher satisfaction and productivity.</p>
+      </div>
+      <div style="background: var(--off-white); border: 1px solid var(--light-gray); border-top: 3px solid var(--navy); border-radius: 4px; padding: 2rem;">
+        <div style="font-size: 2rem; margin-bottom: 1rem;">🤝</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.75rem;">Client & Visitor Impressions</h3>
+        <p style="font-size: 0.87rem; color: var(--gray); line-height: 1.7;">The moment a client walks through your door, they're forming an opinion. A dirty reception or unclean toilet sends the wrong message. A spotless office signals professionalism and pride in your brand. First impressions are made in seconds and last a long time.</p>
+      </div>
+      <div style="background: var(--off-white); border: 1px solid var(--light-gray); border-top: 3px solid var(--navy); border-radius: 4px; padding: 2rem;">
+        <div style="font-size: 2rem; margin-bottom: 1rem;">⚖️</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.75rem;">Legal & Health and Safety Duties</h3>
+        <p style="font-size: 0.87rem; color: var(--gray); line-height: 1.7;">Under the Workplace (Health, Safety and Welfare) Regulations 1992, UK employers have a legal duty to maintain clean workplaces. Failure can result in HSE enforcement, fines, and liability for employee illness. Schools and warehouses carry additional regulatory requirements around hygiene and welfare facilities.</p>
+      </div>
+      <div style="background: var(--off-white); border: 1px solid var(--light-gray); border-top: 3px solid var(--navy); border-radius: 4px; padding: 2rem;">
+        <div style="font-size: 2rem; margin-bottom: 1rem;">📈</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.75rem;">Productivity & Focus</h3>
+        <p style="font-size: 0.87rem; color: var(--gray); line-height: 1.7;">Clutter, dust, and disorder reduce concentration and increase stress. For warehouses, dirty floors create slip hazards. For schools, unclean kitchens create food safety risks. A clean environment enables your people to do their best work safely.</p>
+      </div>
+      <div style="background: var(--off-white); border: 1px solid var(--light-gray); border-top: 3px solid var(--navy); border-radius: 4px; padding: 2rem;">
+        <div style="font-size: 2rem; margin-bottom: 1rem;">🏫</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.75rem;">Schools: Safeguarding & Duty of Care</h3>
+        <p style="font-size: 0.87rem; color: var(--gray); line-height: 1.7;">Schools have a special duty of care. Unclean classrooms and canteens spread infections affecting attendance and learning. Ofsted and local authority inspections take hygiene seriously. A professionally maintained school supports safeguarding obligations and reassures parents their children are safe.</p>
+      </div>
+      <div style="background: var(--off-white); border: 1px solid var(--light-gray); border-top: 3px solid var(--navy); border-radius: 4px; padding: 2rem;">
+        <div style="font-size: 2rem; margin-bottom: 1rem;">🏭</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.75rem;">Warehouses: Safety & Compliance</h3>
+        <p style="font-size: 0.87rem; color: var(--gray); line-height: 1.7;">In warehouses, cleanliness is a safety issue. Spillages and debris create serious slip, trip, and fire hazards. Regular professional cleaning keeps your facility HSE-compliant, reduces insurance risk, and protects your workforce. An audit-ready warehouse reflects well with clients and inspectors.</p>
+      </div>
+    </div>
+    <div style="background: var(--navy); border-radius: 6px; padding: 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 2rem; text-align: center;">
+      <div><div style="font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--accent);">80%</div><div style="font-size: 0.8rem; color: rgba(255,255,255,0.55); margin-top: 0.3rem; line-height: 1.5;">of common illnesses are spread by contaminated surfaces in workplaces</div></div>
+      <div><div style="font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--accent);">15%</div><div style="font-size: 0.8rem; color: rgba(255,255,255,0.55); margin-top: 0.3rem; line-height: 1.5;">average reduction in staff sick days in regularly professionally cleaned offices</div></div>
+      <div><div style="font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--accent);">93%</div><div style="font-size: 0.8rem; color: rgba(255,255,255,0.55); margin-top: 0.3rem; line-height: 1.5;">of employees say a clean workplace makes them feel more respected by their employer</div></div>
+      <div><div style="font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--accent);">£3</div><div style="font-size: 0.8rem; color: rgba(255,255,255,0.55); margin-top: 0.3rem; line-height: 1.5;">saved in lost productivity for every £1 spent on professional cleaning</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- COSHH EXPLAINED -->
+<section class="section" id="coshh" style="background: var(--navy); padding: 100px 5%;">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-eyebrow" style="color: var(--accent);">Chemical Safety</div>
+      <h2 style="color: var(--white);">What is COSHH and<br/>why does it matter?</h2>
+      <p class="section-sub" style="color: rgba(255,255,255,0.55);">Every PristineEdge operative is COSHH trained before they work on any client site. Here is what that means and why it protects your business.</p>
+    </div>
+    <div style="background: rgba(200,168,75,0.08); border: 1px solid rgba(200,168,75,0.25); border-radius: 6px; padding: 2.5rem; margin-bottom: 2.5rem;">
+      <div style="font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800; color: var(--accent); margin-bottom: 1rem;">What is COSHH?</div>
+      <p style="font-size: 0.92rem; color: rgba(255,255,255,0.75); line-height: 1.8; margin-bottom: 1rem;">COSHH stands for <strong style="color:var(--white);">Control of Substances Hazardous to Health</strong> — a set of UK regulations (COSHH Regulations 2002) requiring employers to properly control exposure to hazardous substances in the workplace. In commercial cleaning, these substances are encountered daily: bleach, disinfectants, descalers, degreasers, solvents, and industrial chemicals. Without proper training, incorrect use can cause skin burns, respiratory damage, eye injuries, long-term lung disease, and in serious cases, fatalities.</p>
+      <p style="font-size: 0.92rem; color: rgba(255,255,255,0.75); line-height: 1.8;">Having untrained staff using chemicals on your premises creates a <strong style="color:var(--white);">legal liability for you as a business owner</strong>. PristineEdge eliminates that risk entirely — every operative is COSHH trained and certified before they ever step on your site.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 2.5rem;">
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 1.75rem;">
+        <div style="font-size: 1.5rem; margin-bottom: 0.75rem;">📋</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--white); margin-bottom: 0.75rem;">Risk Assessment & Safety Data Sheets</h3>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.55); line-height: 1.65;">Before using any chemical, our staff consult the product's Safety Data Sheet (SDS), which details hazards, first aid measures, storage requirements, and correct PPE. A site-specific risk assessment is completed for every new contract we take on.</p>
+      </div>
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 1.75rem;">
+        <div style="font-size: 1.5rem; margin-bottom: 0.75rem;">🥽</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--white); margin-bottom: 0.75rem;">Personal Protective Equipment (PPE)</h3>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.55); line-height: 1.65;">Staff are trained in correct PPE selection for each task — nitrile gloves for chemical handling, eye protection with corrosive agents, respiratory masks in confined spaces, and full protective suits for hazardous environments. All PPE is supplied and maintained by PristineEdge.</p>
+      </div>
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 1.75rem;">
+        <div style="font-size: 1.5rem; margin-bottom: 0.75rem;">🚫</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--white); margin-bottom: 0.75rem;">Safe Storage & Chemical Segregation</h3>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.55); line-height: 1.65;">Mixing incompatible chemicals — such as bleach and ammonia — can create toxic gases. Our staff are trained to store chemicals correctly, never mix products, label all containers, and dispose of waste safely in line with UK environmental regulations.</p>
+      </div>
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 1.75rem;">
+        <div style="font-size: 1.5rem; margin-bottom: 0.75rem;">🫁</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--white); margin-bottom: 0.75rem;">Ventilation & Exposure Control</h3>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.55); line-height: 1.65;">Many cleaning chemicals release harmful fumes over time. Our team is trained to ensure adequate ventilation, use minimum effective concentrations, and recognise early symptoms of overexposure so they can act quickly to protect themselves and people nearby.</p>
+      </div>
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 1.75rem;">
+        <div style="font-size: 1.5rem; margin-bottom: 0.75rem;">🚨</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--white); margin-bottom: 0.75rem;">Emergency Procedures</h3>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.55); line-height: 1.65;">Every operative is trained for chemical spillages, skin or eye contact, and accidental ingestion — including immediate first aid, when to call 999, how to contain a spill, and how to report incidents under RIDDOR (Reporting of Injuries, Diseases and Dangerous Occurrences Regulations).</p>
+      </div>
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; padding: 1.75rem;">
+        <div style="font-size: 1.5rem; margin-bottom: 0.75rem;">🌿</div>
+        <h3 style="font-family: 'Syne', sans-serif; font-size: 0.95rem; font-weight: 700; color: var(--white); margin-bottom: 0.75rem;">Eco-Friendly Alternatives</h3>
+        <p style="font-size: 0.84rem; color: rgba(255,255,255,0.55); line-height: 1.65;">Where possible we use low-VOC, biodegradable, and eco-certified products — especially in schools and offices with children or sensitive individuals. These reduce chemical exposure risk and environmental impact without compromising results.</p>
+      </div>
+    </div>
+    <div style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 6px; padding: 2rem; display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;">
+      <div style="font-size: 2.5rem;">🛡️</div>
+      <div>
+        <div style="font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700; color: var(--white); margin-bottom: 0.4rem;">Our COSHH commitment to you</div>
+        <p style="font-size: 0.87rem; color: rgba(255,255,255,0.55); line-height: 1.65; max-width: 700px;">Every operative holds a current COSHH awareness certificate. Supervisors hold a full COSHH supervisor qualification. We maintain up-to-date Safety Data Sheets for all products, carry out site-specific risk assessments, and can provide full COSHH documentation to any client on request.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="section-eyebrow">Get in Touch</div>
+    <h2>Request your free quote<br/>or apply for a job</h2>
+    <p class="section-sub">Whether you're a business looking for a cleaning contract or someone wanting to join our team — get in touch and we'll respond within 24 hours.</p>
+    <div class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="John Smith" />
+        </div>
+        <div class="form-group">
+          <label>Company Name (if applicable)</label>
+          <input type="text" placeholder="Acme Ltd" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="07700 000000" />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="john@example.co.uk" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>I am enquiring about...</label>
+        <select>
+          <option value="">Select...</option>
+          <optgroup label="— Cleaning Services —">
+            <option>Office Cleaning Contract (Daily)</option>
+            <option>Office Cleaning Contract (Weekly)</option>
+            <option>Warehouse Cleaning</option>
+            <option>School Cleaning Contract</option>
+            <option>One-Off Deep Clean</option>
+            <option>Hazardous / Specialist Cleaning</option>
+          </optgroup>
+          <optgroup label="— Jobs —">
+            <option>Job — Commercial Cleaner</option>
+            <option>Job — Industrial Cleaner</option>
+            <option>Job — School Site Cleaner</option>
+            <option>Job — Cleaning Supervisor</option>
+            <option>Job — Hazardous Cleaning Operative</option>
+            <option>Job — General Enquiry / Send CV</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Message / Details</label>
+        <textarea placeholder="Tell us about your premises or role you're interested in. Include your location and any relevant experience..."></textarea>
+      </div>
+      <div class="form-submit">
+        <button class="btn-primary" style="padding: 1rem 3rem; font-size: 0.95rem;">Send Enquiry →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">PristineEdge <span>Commercial</span></div>
+    <ul class="footer-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#areas">Areas</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#jobs">Jobs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div>© 2026 PristineEdge Commercial Cleaning. Newcastle upon Tyne, NE.</div>
+  </div>
+</footer>
+
+</body>
+</html>
